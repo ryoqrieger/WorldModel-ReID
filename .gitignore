@@ -1,0 +1,8 @@
+# files too big for GitHub (100 MB limit per file)
+models/
+raw/
+features/clips.npz
+features/frozen_vjepa_rect_diverse.npy
+*.pt
+*.part.npz
+.ipynb_checkpoints/

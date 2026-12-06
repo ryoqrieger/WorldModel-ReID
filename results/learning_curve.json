@@ -1,0 +1,1 @@
+[{"training people": 50, "epochs": 90, "Rank-1": 83.0, "Rank-5": 98.33, "mAP": 89.52}, {"training people": 100, "epochs": 45, "Rank-1": 90.67, "Rank-5": 98.67, "mAP": 94.35}, {"training people": 150, "epochs": 30, "Rank-1": 93.0, "Rank-5": 99.33, "mAP": 95.75}]

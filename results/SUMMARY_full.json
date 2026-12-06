@@ -1,0 +1,235 @@
+{
+ "mode": "full",
+ "epochs": 30,
+ "config": {
+  "mode": "rect",
+  "frames": "diverse",
+  "pose": true,
+  "wm": true,
+  "camnorm": true,
+  "wm_weight": 0.2,
+  "n_train_blocks": 12,
+  "clip": true,
+  "lr_clip": 1e-05,
+  "aux": true,
+  "clip_frames": 8
+ },
+ "full_model_per_split": [
+  {
+   "split": 0,
+   "rank1": 88.0,
+   "rank5": 97.33333333333334,
+   "rank10": 99.66666666666666,
+   "rank20": 100.0,
+   "mAP": 92.43055555555556
+  },
+  {
+   "split": 1,
+   "rank1": 93.0,
+   "rank5": 99.33333333333333,
+   "rank10": 100.0,
+   "rank20": 100.0,
+   "mAP": 95.75317460317459
+  },
+  {
+   "split": 2,
+   "rank1": 92.66666666666666,
+   "rank5": 97.0,
+   "rank10": 98.33333333333334,
+   "rank20": 99.66666666666666,
+   "mAP": 94.83564335990808
+  },
+  {
+   "split": 3,
+   "rank1": 95.33333333333334,
+   "rank5": 99.33333333333333,
+   "rank10": 99.33333333333333,
+   "rank20": 100.0,
+   "mAP": 97.21008403361344
+  },
+  {
+   "split": 4,
+   "rank1": 91.66666666666666,
+   "rank5": 99.33333333333333,
+   "rank10": 99.33333333333333,
+   "rank20": 100.0,
+   "mAP": 95.29305555555555
+  },
+  {
+   "split": 5,
+   "rank1": 95.0,
+   "rank5": 100.0,
+   "rank10": 100.0,
+   "rank20": 100.0,
+   "mAP": 97.23333333333333
+  },
+  {
+   "split": 6,
+   "rank1": 92.0,
+   "rank5": 98.66666666666667,
+   "rank10": 99.66666666666666,
+   "rank20": 100.0,
+   "mAP": 94.85277777777777
+  },
+  {
+   "split": 7,
+   "rank1": 96.33333333333334,
+   "rank5": 100.0,
+   "rank10": 100.0,
+   "rank20": 100.0,
+   "mAP": 97.86111111111111
+  },
+  {
+   "split": 8,
+   "rank1": 92.33333333333333,
+   "rank5": 99.66666666666666,
+   "rank10": 100.0,
+   "rank20": 100.0,
+   "mAP": 95.94444444444444
+  },
+  {
+   "split": 9,
+   "rank1": 95.33333333333334,
+   "rank5": 100.0,
+   "rank10": 100.0,
+   "rank20": 100.0,
+   "mAP": 97.31666666666666
+  }
+ ],
+ "full_model_clean_splits_1_to_9": {
+  "rank1": [
+   93.74074074074073,
+   1.6463785756217002
+  ],
+  "rank5": [
+   99.25925925925927,
+   0.899626503814156
+  ],
+  "rank10": [
+   99.62962962962962,
+   0.5315814849780469
+  ],
+  "rank20": [
+   99.96296296296296,
+   0.1047565601757878
+  ],
+  "mAP": [
+   96.2555878761761,
+   1.0969887345103888
+  ]
+ },
+ "frozen_vjepa": {
+  "diverse|none": {
+   "rank1": 1.9,
+   "mAP": 6.133252765346251
+  },
+  "diverse|centre": {
+   "rank1": 6.666666666666667,
+   "mAP": 12.515281603423526
+  },
+  "diverse|zscore": {
+   "rank1": 7.233333333333334,
+   "mAP": 13.829967620066082
+  },
+  "even|none": {
+   "rank1": 0.8666666666666668,
+   "mAP": 4.723264373240239
+  },
+  "even|centre": {
+   "rank1": 6.966666666666666,
+   "mAP": 13.557972018951238
+  },
+  "even|zscore": {
+   "rank1": 7.433333333333333,
+   "mAP": 14.856453678852052
+  }
+ },
+ "ablation": [
+  {
+   "model": "full",
+   "Rank-1": 93.67,
+   "Rank-5": 98.56,
+   "mAP": 95.93,
+   "Rank-1 (no extra cam. norm.)": 92.78,
+   "change in Rank-1": 0.0,
+   "change in mAP": 0.0
+  },
+  {
+   "model": "no_camnorm",
+   "Rank-1": 92.44,
+   "Rank-5": 98.78,
+   "mAP": 95.21,
+   "Rank-1 (no extra cam. norm.)": 92.44,
+   "change in Rank-1": -1.22,
+   "change in mAP": -0.72
+  },
+  {
+   "model": "no_pose",
+   "Rank-1": 92.67,
+   "Rank-5": 98.44,
+   "mAP": 95.27,
+   "Rank-1 (no extra cam. norm.)": 91.56,
+   "change in Rank-1": -1.0,
+   "change in mAP": -0.66
+  },
+  {
+   "model": "no_wm",
+   "Rank-1": 93.33,
+   "Rank-5": 98.78,
+   "mAP": 95.97,
+   "Rank-1 (no extra cam. norm.)": 92.11,
+   "change in Rank-1": -0.33,
+   "change in mAP": 0.04
+  },
+  {
+   "model": "no_diverse",
+   "Rank-1": 92.78,
+   "Rank-5": 98.56,
+   "mAP": 95.42,
+   "Rank-1 (no extra cam. norm.)": 91.89,
+   "change in Rank-1": -0.89,
+   "change in mAP": -0.52
+  },
+  {
+   "model": "no_vjepa",
+   "Rank-1": 93.22,
+   "Rank-5": 99.22,
+   "mAP": 95.97,
+   "Rank-1 (no extra cam. norm.)": 92.11,
+   "change in Rank-1": -0.44,
+   "change in mAP": 0.04
+  },
+  {
+   "model": "no_clip",
+   "Rank-1": 64.0,
+   "Rank-5": 87.78,
+   "mAP": 74.74,
+   "Rank-1 (no extra cam. norm.)": 64.78,
+   "change in Rank-1": -29.67,
+   "change in mAP": -21.2
+  }
+ ],
+ "learning_curve": [
+  {
+   "training people": 50,
+   "epochs": 90,
+   "Rank-1": 83.0,
+   "Rank-5": 98.33,
+   "mAP": 89.52
+  },
+  {
+   "training people": 100,
+   "epochs": 45,
+   "Rank-1": 90.67,
+   "Rank-5": 98.67,
+   "mAP": 94.35
+  },
+  {
+   "training people": 150,
+   "epochs": 30,
+   "Rank-1": 93.0,
+   "Rank-5": 99.33,
+   "mAP": 95.75
+  }
+ ]
+}
