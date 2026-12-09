@@ -1,0 +1,1 @@
+{"version": "B_diverse4_even4", "frames": "diverse4_even4", "split": 7, "epochs": 30, "minutes": 16.15988198121389, "plain": {"rank1": 96.33333333333334, "rank5": 100.0, "rank10": 100.0, "rank20": 100.0, "mAP": 97.91666666666666}, "camnorm": {"rank1": 96.33333333333334, "rank5": 100.0, "rank10": 100.0, "rank20": 100.0, "mAP": 97.97222222222223}}
